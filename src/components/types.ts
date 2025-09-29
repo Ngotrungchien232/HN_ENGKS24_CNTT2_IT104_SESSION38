@@ -1,7 +1,7 @@
 export interface Book {
-  id: string;
+  id: number | string;
   title: string;
   author: string;
   year: number;
-  category: string;
+  category: number;
 }

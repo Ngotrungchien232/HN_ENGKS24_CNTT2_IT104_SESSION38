@@ -1,11 +1,11 @@
-import type { Book } from './types';
-import BookItem from './BookItem';
-import React from 'react';
+import type { Book } from "./types";
+import BookItem from "./BookItem";
+import React from "react";
 
 interface Props {
   books: Book[];
   onEdit: (b: Book) => void;
-  onDelete: (id: string) => void;
+  onDelete: (id: number) => void;
 }
 
 const BookList: React.FC<Props> = ({ books, onEdit, onDelete }) => {
